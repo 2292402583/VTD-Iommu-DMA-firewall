@@ -1,6 +1,9 @@
 # vtd-dma-guard
 
-基于 **Intel VT-d** 的 Windows x64 实验性 DMA 隔离与 **4KB 页级**读写拦截工具，基于 `Hypervisor From Scratch (Part 7)` 扩展实现，附带交互式控制台测试端，用于验证不可信 PCIe 设备的 DMA 阻断与故障捕获。
+基于 **Intel VT-d** 的 Windows x64 实验性 DMA 隔离与 **4KB 页级**读写拦截工具，基于 `Hypervisor From Scratch (Part 7)` 扩展实现，附带交互式控制台测试端，用于验证不可信 PCIe 设备的 DMA 阻断与故障捕获。<img width="1016" height="780" alt="7$$M2M5{S{Q7A9`7%HA_LYI" src="https://github.com/user-attachments/assets/cb878fa3-3c19-4afd-87cf-7b7f37241e45" />
+<img width="1012" height="841" alt="8`((%HL2Q~M0UT)7TAK)PJ0" src="https://github.com/user-attachments/assets/4780eb8f-6389-4283-9017-25edecbda50a" />
+<img width="1652" height="902" alt="CV6X)T073ADL~X0}5$SOM J" src="https://github.com/user-attachments/assets/55338341-c0ee-4169-9840-74fc76433db1" />
+
 
 > **免责声明**：本项目仅供安全研究、技术学习与授权环境下的防御性验证使用。驱动运行于内核态（Ring 0），操作不当可能导致蓝屏（如 `0xE6`）或数据丢失，且测试需临时关闭部分系统安全机制。请仅在独立测试机上使用，完整条款见 [LICENSE / 免责说明](#免责声明)。
 
